@@ -50,7 +50,7 @@
         <div>
           <h2 class="section-title">Sobre <span>mim</span></h2>
           <p>Sou um desenvolvedor apaixonado por criar software e jogos do zero. Gosto de entender como as coisas funcionam por baixo dos panos e de transformar problemas complexos em soluções simples.</p>
-          <p>Estou sempre estudando novas tecnologias e buscando evoluir com projetos práticos. Troque este texto pela sua própria história: formação, experiências e o que te motiva.</p>
+          <p>Estou sempre estudando novas tecnologias e buscando evoluir com projetos práticos.</p>
         </div>
         <div class="stats">
           <div class="stat"><strong>+4</strong><span>Projetos concluídos</span></div>
@@ -112,7 +112,7 @@
             </div>
             <div class="project-body">
               <h3>Dungeon Runaway</h3>
-              <p>Jogo de fuga em dungeon onde o jogador precisa escapar de armadilhas e inimigos. Descreva aqui as mecânicas principais e o seu papel no desenvolvimento.</p>
+              <p>Jogo de fuga em dungeon onde o jogador precisa escapar de armadilhas e inimigos.</p>
               <div class="chips">
                 <span class="chip">Game Dev</span>
                 <span class="chip">C#</span>
@@ -120,33 +120,31 @@
               </div>
               <div class="project-links">
                 <a href="https://matheus-didini.itch.io/dungeon-runaway" target="_blank" rel="noopener">Jogar →</a>
-                <a href="#" target="_blank" rel="noopener">Código →</a>
               </div>
             </div>
           </article>
 
           <article class="project">
             <div class="project-img">
-              <img src="fotoprojeto.jpg" alt="Captura de tela do projeto">
+              <img src="fotoprojeto.jpg" alt="Logo do projeto Entrevias">
             </div>
             <div class="project-body">
-              <h3>Nome do Projeto</h3>
-              <p>Descreva o que o projeto faz, qual problema resolve e quais tecnologias você usou para construí-lo.</p>
+              <h3>Entrevias</h3>
+              <p>Site desenvolvido em grupo como projeto acadêmico.</p>
               <div class="chips">
                 <span class="chip">JavaScript</span>
                 <span class="chip">HTML</span>
                 <span class="chip">CSS</span>
               </div>
               <div class="project-links">
-                <a href="https://sites.google.com/cesar.school/grupo-11-projetos/entrevias?authuser=0" target="_blank" rel="noopener">Ver site →</a>
-                <a href="#" target="_blank" rel="noopener">Código →</a>
+                <a href="https://sites.google.com/cesar.school/grupo-11-projetos/entrevias" target="_blank" rel="noopener">Ver site →</a>
               </div>
             </div>
           </article>
 
           <article class="project">
             <div class="project-img">
-              <img src="sentinelalog.jpg" alt="Captura de tela do sistema SentinelaLog">
+              <img src="SentinelaLog.jpg" alt="Captura de tela do sistema SentinelaLog">
             </div>
             <div class="project-body">
               <h3>SentinelaLog</h3>
@@ -157,8 +155,7 @@
                 <span class="chip">Monitoramento</span>
               </div>
               <div class="project-links">
-                <a href="https://github.com/joaofilipe23/Repositorio-do-Projeto-SentinelaLog" target="_blank" rel="noopener">Ver repositório do projeto →</a>
-                <a href="#" target="_blank" rel="noopener">Código →</a>
+                <a href="https://github.com/joaofilipe23/Repositorio-do-Projeto-SentinelaLog" target="_blank" rel="noopener">Ver repositório →</a>
               </div>
             </div>
           </article>
@@ -175,7 +172,7 @@
         <div class="contact-links">
           <a href="mailto:rhandomaguiar10@gmail.com" class="btn btn-primary">E-mail</a>
           <a href="https://github.com/RhandomAguiar" target="_blank" rel="noopener" class="btn btn-outline">GitHub</a>
-          <a href="https://www.linkedin.com/in/rhandom-aguiar-40a1b121a/" target="_blank" rel="noopener" class="btn btn-outline">LinkedIn</a>
+          <a href="https://www.linkedin.com/in/rhandom-aguiar" target="_blank" rel="noopener" class="btn btn-outline">LinkedIn</a>
         </div>
       </div>
     </section>
@@ -185,33 +182,6 @@
     <div class="container">© <span id="year"></span> Rhandom Shiue. Todos os direitos reservados.</div>
   </footer>
 
-  <script>
-    // Menu mobile
-    const menuBtn = document.getElementById('menuBtn');
-    const navLinks = document.getElementById('navLinks');
-    menuBtn.addEventListener('click', () => navLinks.classList.toggle('open'));
-    navLinks.querySelectorAll('a').forEach(a =>
-      a.addEventListener('click', () => navLinks.classList.remove('open'))
-    );
-
-    // Animação ao rolar
-    const revealEls = document.querySelectorAll('.reveal');
-    if ('IntersectionObserver' in window) {
-      const observer = new IntersectionObserver((entries) => {
-        entries.forEach(e => {
-          if (e.isIntersecting) {
-            e.target.classList.add('visible');
-            observer.unobserve(e.target);
-          }
-        });
-      }, { threshold: 0, rootMargin: '0px 0px -40px 0px' });
-      revealEls.forEach(el => observer.observe(el));
-    } else {
-      revealEls.forEach(el => el.classList.add('visible'));
-    }
-
-    // Ano do rodapé
-    document.getElementById('year').textContent = new Date().getFullYear();
-  </script>
+  <script src="script.js"></script>
 </body>
 </html>
